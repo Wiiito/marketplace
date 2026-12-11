@@ -1,6 +1,6 @@
 [submodule "services/auth"]
 	path = services/auth
-	url = ../vitrine-auth.git
+	url = ../marketplace-auth.git
 [submodule "services/email"]
 	path = services/email
-	url = ../vitrine-email.git
+	url = ../marketplace-email.git
